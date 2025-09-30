@@ -1,0 +1,60 @@
+{
+  "home": {
+    "title": "Welcome to Dashboard App",
+    "subtitle": "A modern React application with authentication and data management",
+    "loginButton": "Login",
+    "logoutButton": "Logout",
+    "features": {
+      "title": "Key Features",
+      "auth": "Secure Authentication",
+      "auth_desc": "Protected routes with HOC pattern",
+      "dashboard": "Interactive Dashboard",
+      "dashboard_desc": "Real-time data with React Query",
+      "responsive": "Responsive Design",
+      "responsive_desc": "Mobile-first responsive layout",
+      "i18n": "Internationalization Ready",
+      "i18n_desc": "Full internationalization support"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "navigation": {
+      "overview": "Overview",
+      "quiz": "Quizzes",
+      "reports": "Reports",
+      "settings": "Settings"
+    },
+    "stats": {
+      "totalUsers": "Total Announcements",
+      "totalQuizzes": "Total Quizzes",
+      "availableQuizzes": "Available to start",
+      "growthSubtitle": "+12% from last month"
+    },
+    "errorTitle": "Failed to load dashboard data",
+    "chartPlaceholder": "Chart Component Placeholder",
+    "activityPlaceholder": "Activity Feed Placeholder"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "appName": "Dashboard App"
+  },
+  "quizzes": {
+    "loading": "Loading quizzes...",
+    "errorTitle": "Failed to load quizzes",
+    "noQuizzes": "No quizzes available at the moment.",
+    "availableQuizzes": "Available Quizzes",
+    "questionCount": "Questions: {{count}}"
+  },
+  "exam": {
+    "loading": "Loading exam...",
+    "errorTitle": "Failed to load exam",
+    "noExamFound": "No exam found with this ID.",
+    "completed": "You have completed the exam!",
+    "questionProgress": "Question {{current}} of {{total}}",
+    "nextButton": "Next Question",
+    "finishButton": "Finish Exam"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dashboard": {
+    "users": "1,234",
+    "revenue": "$45,678",
+    "orders": "567",
+    "growth": "23%"
+  },
+  "analytics": {
+    "pageViews": 12543,
+    "uniqueVisitors": 8921,
+    "bounceRate": "32%",
+    "avgSessionDuration": "3:45"
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "Admin"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "role": "User"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "home": {
+    "title": "أهلاً بك في تطبيق لوحة التحكم",
+    "subtitle": "تطبيق React حديث مع نظام مصادقة وإدارة بيانات",
+    "loginButton": "تسجيل الدخول",
+    "logoutButton": "تسجيل الخروج",
+    "features": {
+      "title": "الميزات الرئيسية",
+      "auth": "مصادقة آمنة",
+      "auth_desc": "مسارات محمية باستخدام نمط HOC",
+      "dashboard": "لوحة تحكم تفاعلية",
+      "dashboard_desc": "بيانات لحظية باستخدام React Query",
+      "responsive": "تصميم متجاوب",
+      "responsive_desc": "تخطيط متجاوب يعطي الأولوية للجوال",
+      "i18n": "دعم تعدد اللغات",
+      "i18n_desc": "دعم كامل للغات متعددة"
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "أهلاً بعودتك",
+    "navigation": {
+      "overview": "نظرة عامة",
+      "quiz": "الاختبارات",
+      "reports": "التقارير",
+      "settings": "الإعدادات"
+    },
+    "stats": {
+      "totalUsers": "إجمالي الإعلانات",
+      "totalQuizzes": "إجمالي الاختبارات",
+      "availableQuizzes": "متاحة للبدء",
+      "growthSubtitle": "+12% عن الشهر الماضي"
+    },
+    "errorTitle": "فشل تحميل بيانات لوحة التحكم",
+    "chartPlaceholder": "مكون الرسم البياني",
+    "activityPlaceholder": "مكون آخر الأخبار"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "retry": "إعادة المحاولة",
+    "appName": "تطبيق لوحة التحكم"
+  },
+  "quizzes": {
+    "loading": "جاري تحميل الاختبارات...",
+    "errorTitle": "فشل تحميل الاختبارات",
+    "noQuizzes": "لا توجد اختبارات متاحة حالياً.",
+    "availableQuizzes": "الاختبارات المتاحة",
+    "questionCount": "عدد الأسئلة: {{count}}"
+  },
+  "exam": {
+    "loading": "جاري تحميل الامتحان...",
+    "errorTitle": "فشل تحميل الامتحان",
+    "noExamFound": "لا يوجد امتحان بهذا المعرف.",
+    "completed": "لقد أنهيت الاختبار!",
+    "questionProgress": "السؤال {{current}} من {{total}}",
+    "nextButton": "السؤال التالي",
+    "finishButton": "إنهاء الاختبار"
+  }
+}
